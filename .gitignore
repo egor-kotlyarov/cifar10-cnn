@@ -1,0 +1,13 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+
+# data
+data/
+
+# model weights
+*.pth
+
+# uv
+uv.lock
